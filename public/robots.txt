@@ -1,0 +1,15 @@
+User-agent: *
+Allow: /
+Allow: /about
+Allow: /schedule
+Allow: /pricing
+Allow: /reviews
+Allow: /contact
+
+Disallow: /auth/
+Disallow: /account/
+Disallow: /admin/
+Disallow: /api/
+Disallow: /legal/private
+
+Sitemap: https://yoga-na-kryshe.ru/sitemap.xml
